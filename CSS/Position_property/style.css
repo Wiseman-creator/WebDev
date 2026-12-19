@@ -1,0 +1,43 @@
+*{
+    margin: 0;padding: 0;
+}
+.parent{
+    margin: 30px;
+    padding: 40px;
+    border: 4px solid #0d53d7;
+    position: absolute;
+    /* Transfrom,filter, or prespective [properties can also make an element appear as positioned*/
+    /* transform: translate(0); */
+    /* filter: invert(0); */
+}
+.box{
+    border: 2px solid #000;
+    height: 180px;
+    width: 75vw;
+    margin: 3px;
+    padding: 3px;
+}
+
+.box1{
+    background-color: aqua;
+    position: sticky;
+    top:0px ;
+    /* position: absolute;
+    top: 0px;
+    left: 3px; */
+    /* position: relative;
+    top: 34px;
+    left: 34px; */
+}
+.box2{
+    background-color: rgb(255, 21, 0);
+    /* position: relative; */
+    
+}
+.box3{
+    background-color: rgb(16, 20, 255);
+    position: fixed;
+    top: 250px;
+    height: 50px;
+
+}

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+
+<body>
+    <h1>Student Registration</h1>
+
+    <form action="/upload" method="post" enctype="multipart/form-data">
+
+        <label for="student-name">Student Name:</label>
+
+        <!-- For tells the browser this text label belong to the input field that has this specific id. -->
+
+        <input type="text" placeholder="Enter Your Name" id="student-name" name="studentName" autocomplete="name">
+
+        <!-- Type tells the browser what kind of input box to display
+        e.g.n text,password,email,checkbox,radio... -->
+
+        <!-- Id gives the input a  unique name on the page
+        This is what labels connect to -->
+
+        <!-- Name labels the data when the form is submitted to a server or processed by JavaScript -->
+
+        <br><br>
+        <label for="code">Student ID:</label>
+        <input type="text" id="code" name="code" pattern="[A-Z]{2}[0-9]{4}"
+            title="Enter two uppercase letters followed by seven digits" required>
+        <br><br>
+
+        <label for="code">Student ID:</label>
+        <input type="text" id="code" name="code" value="ST1234567" disabled>
+        <br><br>
+
+        <label for="dateofbirth">Date of Birth:</label>
+        <input type="date" name="date_of_birth" id="dateofbirth">
+
+        <br><br>
+
+        <label for="student-email">Email:</label>
+        <input type="email" id="student-email" name="email">
+
+        <br><br>
+
+        <label for="contact-number">Contact Number:</label>
+        <input type="tel" name="contactInfo" id="contact-number">
+
+        <br><br>
+
+        <fieldset>
+            <legend>Gender:</legend>
+
+            <div><label for="gen_male">Male</label><input type="radio" name="gender" id="gen_male"></div>
+            <div><label for="gen_female">Female</label><input type="radio" name="gender" id="gen_female"></div>
+            <div><label for="gen_others">Others</label><input type="radio" name="gender" id="gen_others"></div>
+        </fieldset>
+
+        <br><br>
+        <fieldset>
+            <p>Select Your Hobbies</p>
+            <input type="checkbox" id="coding" name="hobbies" value="coding">
+            <label for="coding">Coding</label>
+
+            <br>
+
+            <input type="checkbox" id="reading" name="hobbies" value="reading">
+            <label for="reading">Reading</label>
+
+            <br>
+
+            <input type="checkbox" id="cricket" name="hobbies" value="cricket">
+            <label for="cricket">Cricket</label>
+
+            <br>
+
+            <input type="checkbox" id="music" name="hobbies" value="music">
+            <label for="music">Music</label>
+        </fieldset>
+        <br><br>
+        <label for="subject">Favourite subject:</label>
+
+        <input type="text" id="subject" name="subject" list="subjects">
+
+        <datalist id="subjects">
+            <option value="Mathematics">
+            <option value="Physics">
+            <option value="Statistics">
+            <option value="Computer Science">
+        </datalist>
+        <!-- Datalist provide a suggestion while generally allowing the user to type a different value -->
+        <br><br>
+        <label for="age">Age:</label>
+        <input type="number" id="age" name="age" min="18" max="100">
+        <br><br>
+        <label for="course">Choose Your Course:</label>
+
+        <select name="course" id="course">
+            <option value="">-- Select a course --</option>
+            <option value="mathematics">Mathematics</option>
+            <option value="physics">Physics</option>
+            <option value="chemistry">Chemistry</option>
+            <option value="statitics">Statistics</option>
+        </select>
+        <br><br>
+
+        <label for="program">Choose a program:</label>
+
+        <select id="program" name="program">
+            <optgroup label="Undergraduate">
+                <option value="bsc-math">B.Sc. Mathematics</option>
+                <option value="bsc-physics">B.Sc. Physics</option>
+            </optgroup>
+
+            <optgroup label="Postgraduate">
+                <option value="msc-math">M.Sc. Mathematics</option>
+                <option value="msc-statistics">M.Sc. Statistics</option>
+            </optgroup>
+        </select>
+
+        <br><br>
+
+        <label for="message">Enter Your Thoughts:</label>
+        <textarea name="message" id="message" cols="60" rows="5" placeholder="Write your message here... "></textarea>
+        <br><br>
+
+        <button type="submit">Send Message</button>
+
+        <br><br>
+
+        <label for="resumefile">Upload Your File</label><br>
+        <input type="file" name="resume" id="resumefile" accept=".pdf,.doc,.docx" required>
+        <button type="submit">Upload</button>
+
+        <br><br>
+
+        <label for="rating">Satisfaction level:</label>
+        <input type="range" id="rating" name="rating" min="1" max="10">
+
+        <br></br>
+
+
+        <button type="submit">Register</button>
+
+        <label for="quantity">Quantity:</label>
+        <input type="number" id="quantity" name="quantity" min="0" max="100" step="5">
+
+        <br>
+
+
+    </form>
+</body>
+
+</html>

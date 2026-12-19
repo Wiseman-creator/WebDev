@@ -1,0 +1,35 @@
+/* CSS Box model defines how the elements are rendered & how their dimensions are calculaetd. */
+/* Components-
+    1.Content - The inner most componet of the box model is the actual content of the element. e.g. text,img,audio...  
+
+    2.Padding - The space between the actual content & the border of the element is padding.
+    
+    3.Border - The border surrounds the content and padding and gives the visual border of the element.
+    
+    4. Margin - The margin is the space outside the element that seperates it from other elements in the layout.*/
+
+p {
+  width: 600px;
+  height: 200px;
+  padding: 15px;
+  border: 10px solid red;
+  margin: 5px;
+  box-sizing: border-box;
+}
+.box{
+    background-color: aquamarine;
+}
+.b1{
+    color: red;
+    padding: 12px;
+    margin: 6px;
+    border:11px solid black;
+}
+.b2{
+    color: chocolate;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}

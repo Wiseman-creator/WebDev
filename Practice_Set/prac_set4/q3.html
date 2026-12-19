@@ -1,0 +1,99 @@
+<!-- Create an HTML form for a travel website to book a vacation. -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Travel Website</title>
+</head>
+
+<body>
+    <header>
+        <h1>Welcome to your ultimate travel destination :)</h1>
+        <p>Plan your dream with us!!!</p>
+    </header>
+
+    <main>
+        <form action="/upload" method="post">
+            <fieldset>
+                <legend>Personal Infromation:</legend>
+                <div><label for="name">Name:</label><input type="text" id="name" name="name"
+                        placeholder="Enter your name" autocomplete="name" required></div>
+                <br>
+
+                <div><label for="contact_number"></label>Phone Number:<input type="tel" id="contact_number"
+                        name="contact_number" placeholder="1234567890" autocomplete="tel" required></div>
+                <br>
+
+                <div><label for="email">Email:</label><input type="email" id="email" name="email"
+                        placeholder="user@gmail.com" autocomplete="email" required></div>
+                <br>
+
+                <fieldset>
+                    <legend>Gender:</legend>
+                    <div><label for="gen_male">Male</label><input type="radio" name="gender" id="gen_male">
+                        <label for="gen_female">Female</label><input type="radio" name="gender" id="gen_female">
+                        <label for="gen_others">Others</label><input type="radio" name="gender" id="gen_others">
+                    </div>
+                </fieldset>
+                <br>
+
+                <div><label for="age">Age:</label><input type="number" id="age" name="age" min="1" max="100" required>
+                </div>
+                <br>
+            </fieldset>
+
+            <!-- Vacation details... -->
+
+            <fieldset>
+                <legend>Vacation Details:</legend>
+
+                <div>
+                    <label for="destination">Choose your destination:</label>
+
+                    <select name="destination" id="destination">
+                        <option value="">--- Choose your destination ---</option>
+                        <option value="puri">puri</option>
+                        <option value="darjeeling">darjeeling</option>
+                        <option value="digha">digha</option>
+                        <option value="others">others</option>
+                    </select>
+                </div><br>
+
+                <div>
+                    <label for="departureDate">Date of deperture:</label>
+                    <input type="date" name="departureDate" id="departureDate">
+                </div><br>
+
+                <div>
+                    <label for="returnDate">Date of return:</label>
+                    <input type="date" name="returnDate" id="returnDate">
+                </div><br>
+
+                <div>
+                    <label for="travelersCount">Number of Travellers:</label>
+                    <input type="number" name="travelersCount" id="travelersCount" value="1" min="1">
+                </div>
+                <div>
+                    <label for="requests">Special Requests:</label>
+                    <textarea id="requests" name="requests" rows="4" cols="35"
+                        placeholder="Tell us about your preferences..."></textarea>
+                </div>
+            </fieldset>
+
+            <!-- Form Actions -->
+            <button type="submit">Book My Vacation</button>
+            <button type="reset">Reset Form</button>
+
+        </form>
+    </main>
+
+    <footer>
+        <p>Thank you for choosing us. Have a wonderful journey!</p>
+    </footer>
+
+</body>
+
+</html>

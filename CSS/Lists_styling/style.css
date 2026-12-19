@@ -1,0 +1,7 @@
+nav ul li{
+    list-style: lower-alpha;
+    list-style-type:"🐵" ;
+    background-color: rgba(115, 255, 0, 0.74);
+    list-style-position: inside;
+    border: 1px solid #000;
+}

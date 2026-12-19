@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS 1</title>
+    <link rel="stylesheet" href="CSS\Selectors\style.css">
+
+    <style>
+        /* CSS Selectors 
+        A CSS selectros is used to select HTML elements for styling
+        body (selector){
+            color: red; [decleration (property:value)]
+            background:pink
+        } */
+
+        /* Element Selectors 
+        It is used to select an element based off the tagname */
+        h2 {
+            background-color: rgb(128, 0, 11);
+        }
+
+        /* ID Selectors 
+        It is used to select an element with a given Id */
+        #green {
+            background-color: green;
+        }
+
+        /* Class Selectors
+        It is used to select an element with a given class */
+
+        .red {
+            background-color: rgb(128, 0, 11);
+        }
+
+        /* Child Selectors */
+        div>p {
+            color: aqua;
+        }
+
+        /* Decendent Selectors */
+        div p {
+            color: rgb(132, 255, 0);
+        }
+
+        /* Universel Selectors */
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Pseudo Selectors */
+        a:visited {
+            color: rgb(255, 217, 0);
+        }
+
+        a:hover {
+            background-color: blue;
+        }
+
+        /* An inline style will override external & internal styles */
+    </style>
+
+</head>
+
+<body>
+    <!-- <h1 style="color: red;">Hello! Sir</h1> -->
+    <!-- Inline style -->
+    <!-- <h1 style="color: rgb(85, 230, 28);">One Piece</h1> -->
+
+    <!-- <style>
+        h1{
+            color:aquamarine ;
+        }
+    </style>
+
+    <h1>Hello! Konnichiwa </h1>
+    Using style tag -->
+
+    <!-- Using External CSS -->
+
+    <h1>Welcome to our website sir!!</h1>
+    <h1>Thanks for visiting us</h1>
+    <p>This is a yellow coloured paragraph</p>
+    <br>
+    <button type="submit">Click Me</button>
+    <br>
+    <div>
+        <ol>
+            <li>Inline css</li>
+            <li>Style Tag CSS</li>
+        </ol>
+    </div>
+
+
+    <div class="red">
+        <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt aliquam omnis a asperiores dolorem quo error
+            fugiat maiores blanditiis ab?
+        </p>
+        <ol>
+            <li>Inline css</li>
+            <li>Style Tag CSS</li>
+        </ol>
+    </div>
+
+    <div id="green">
+        I am another div.
+    </div>
+
+    <div>
+        <a href="https://www.youtube.com/">Google</a>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,11 @@
+.box{
+    border: 1px solid #000;
+    width: 60vw;
+    height: 15vw;
+    overflow: auto;
+    /* overflow-x: auto; */
+    /* overflow-y: hidden; */
+    overflow: auto hidden;
+    white-space: nowrap;
+    /* text-overflow: ellipsis; */
+}

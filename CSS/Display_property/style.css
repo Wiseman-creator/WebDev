@@ -1,0 +1,17 @@
+.box{
+    border: 2px solid blue;
+    background-color: cyan;
+    display: inline-block;
+    width: 100px;
+    margin: 10px;
+    padding: 45px;
+}
+/* .box1{
+    /* display: none; */
+    /* It completely removes the space and element from the page */
+    /* visibility: hidden; */
+    /* It will preserve the space of the element or object but remove from the page} */
+
+*{
+    margin: 0;padding: 0;
+}

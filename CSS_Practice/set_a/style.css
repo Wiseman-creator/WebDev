@@ -1,0 +1,10 @@
+div > p:first-child {
+  background-color: yellow;
+  color: red;
+}
+/* For any differnt paragraph
+div > p:nth-child(no.) */
+div > p {
+  background-color: blue;
+  color: white;
+}

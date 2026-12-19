@@ -1,0 +1,156 @@
+/* *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #eaf0f2;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.card{
+    width: 320px;
+    background-color: #fff;
+    padding: 10vw;
+    border: 2px solid darkgray;
+    border-radius: 18px;
+
+}
+
+.image{
+   width: 100%;
+   height: 100%;
+   object-fit: cover;
+   object-position: center;} 
+*/
+
+/* Basic reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    padding: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #eaf0f2;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #203743;
+}
+
+/* Main card */
+.card {
+    width: 100%;
+    max-width: 368px;
+    padding: 9px;
+    background-color: #ffffff;
+    border: 1px solid #cbd9e2;
+    border-radius: 18px;
+    box-shadow: 0 2px 5px rgba(30, 55, 70, 0.06);
+}
+
+/* Card image */
+.image {
+    width: 100%;
+    height: 268px;
+    overflow: hidden;
+    border-radius: 13px;
+}
+
+.image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* Category tags */
+.tags {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    margin: 19px 12px 20px;
+}
+
+.tag {
+    padding: 4px 11px;
+    border: 1px solid #e0e7ec;
+    border-radius: 20px;
+    color: #718091;
+    font-size: 14px;
+    line-height: 1.2;
+}
+
+/* Title */
+.card h1 {
+    margin: 0 11px 19px;
+    color: #203743;
+    font-size: 29px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+/* Description */
+.description {
+    margin: 0 11px;
+    color: #8996a4;
+    font-size: 17px;
+    line-height: 1.55;
+}
+
+/* Read More button */
+.button-container {
+    display: flex;
+    justify-content: center;
+    margin: 20px 0 9px;
+}
+
+.button-container button {
+    padding: 14px 31px;
+    border: none;
+    border-radius: 30px;
+    background-color: #dfedff;
+    color: #1676e8;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.button-container button:hover {
+    background-color: #cfe3ff;
+    transform: translateY(-1px);
+}
+
+.button-container button:focus-visible {
+    outline: 3px solid #1676e8;
+    outline-offset: 3px;
+}
+
+/* Small-screen adjustment */
+@media (max-width: 400px) {
+    body {
+        padding: 16px;
+    }
+
+    .image {
+        height: 230px;
+    }
+
+    .card h1 {
+        font-size: 26px;
+    }
+
+    .description {
+        font-size: 16px;
+    }
+}
